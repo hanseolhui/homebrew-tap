@@ -1,6 +1,6 @@
 cask "sseudam" do
-  version "1.10.39"
-  sha256 "9b21f0535e2f1fdabb116d901b058509ff01f821934d587cf4e8ea0c7c427d74"
+  version "1.10.40"
+  sha256 "62f1543761602c258c9b891eacc4c2451c6d3ab95c0d5bf7824717ed30976378"
 
   url "https://github.com/hanseolhui/sseudam/releases/download/v#{version}/Sseudam-mac.zip"
   name "쓰담"
