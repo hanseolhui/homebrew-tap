@@ -1,6 +1,6 @@
 cask "toktok" do
-  version "1.5.8"
-  sha256 "5bdaad292a21bfb174627ad366b699788807dee0d4b0a413e9afdf103fe11a92"
+  version "1.5.9"
+  sha256 "21a77261b166482117ae908290702e237c444098398aab7f81773772497d6692"
 
   url "https://github.com/hanseolhui/toktok/releases/download/v#{version}/TokTok-#{version}.zip"
   name "TokTok"
